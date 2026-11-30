@@ -25,3 +25,4 @@ Each day gets its own folder with the source code and a short README explaining 
 | 15 | [Movie Ticket Booking](day-015-movie-ticket-booking/) | Custom exception, throw/throws, try-catch, enum with fields, 2D arrays, ArrayList, removeIf |
 | 16 | [Multi-Threaded File Downloader](day-016-multi-threaded-downloader/) | Runnable, Thread, sleep, join, isAlive, priorities, synchronized, ArrayList |
 | 17 | [Password Generator](day-017-password-generator/) | SecureRandom, StringBuilder, ArrayList, Collections.shuffle, constants, String streams, input validation |
+| 18 | [Inventory Manager](day-018-inventory-manager/) | Classes, HashMap, ArrayList, Comparator sorting, file handling (CSV), String methods, input validation |
