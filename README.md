@@ -28,3 +28,4 @@ Each day gets its own folder with the source code and a short README explaining 
 | 18 | [Inventory Manager](day-018-inventory-manager/) | Classes, HashMap, ArrayList, Comparator sorting, file handling (CSV), String methods, input validation |
 | 19 | [Employee Salary Manager](day-019-employee-salary-manager/) | Stream API, lambda expressions, method references, Comparator, Optional, ArrayList, input validation |
 | 20 | [Event Countdown & Reminder](day-020-event-countdown/) | java.time LocalDate, DateTimeFormatter, ChronoUnit, Period, ArrayList, Comparator sorting, input validation |
+| 21 | [Binary Search Tree](day-021-binary-search-tree/) | Generics, Comparable, recursion, tree traversals, node deletion, nested classes |
