@@ -30,3 +30,4 @@ Each day gets its own folder with the source code and a short README explaining 
 | 20 | [Event Countdown & Reminder](day-020-event-countdown/) | java.time LocalDate, DateTimeFormatter, ChronoUnit, Period, ArrayList, Comparator sorting, input validation |
 | 21 | [Binary Search Tree](day-021-binary-search-tree/) | Generics, Comparable, recursion, tree traversals, node deletion, nested classes |
 | 22 | [Trie Autocomplete](day-022-trie-autocomplete/) | Trie (prefix tree), HashMap children, recursion, StringBuilder backtracking, Collections.sort |
+| 23 | [Graph Route Finder (BFS / DFS)](day-023-graph-route-finder/) | Graph adjacency list, BFS with Queue, DFS recursion, HashMap, HashSet, path reconstruction |
