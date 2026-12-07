@@ -32,3 +32,4 @@ Each day gets its own folder with the source code and a short README explaining 
 | 22 | [Trie Autocomplete](day-022-trie-autocomplete/) | Trie (prefix tree), HashMap children, recursion, StringBuilder backtracking, Collections.sort |
 | 23 | [Graph Route Finder (BFS / DFS)](day-023-graph-route-finder/) | Graph adjacency list, BFS with Queue, DFS recursion, HashMap, HashSet, path reconstruction |
 | 24 | [Dijkstra Shortest Path Finder](day-024-dijkstra-shortest-path/) | Weighted graph, Dijkstra's algorithm, PriorityQueue, Comparator, HashMap distances, path reconstruction |
+| 25 | [LRU Cache](day-025-lru-cache/) | Generics, LinkedHashMap access-order, removeEldestEntry eviction, anonymous inner class, switch expressions |
