@@ -33,3 +33,4 @@ Each day gets its own folder with the source code and a short README explaining 
 | 23 | [Graph Route Finder (BFS / DFS)](day-023-graph-route-finder/) | Graph adjacency list, BFS with Queue, DFS recursion, HashMap, HashSet, path reconstruction |
 | 24 | [Dijkstra Shortest Path Finder](day-024-dijkstra-shortest-path/) | Weighted graph, Dijkstra's algorithm, PriorityQueue, Comparator, HashMap distances, path reconstruction |
 | 25 | [LRU Cache](day-025-lru-cache/) | Generics, LinkedHashMap access-order, removeEldestEntry eviction, anonymous inner class, switch expressions |
+| 26 | [Union-Find Network](day-026-union-find-network/) | Disjoint Set Union, path compression, union by rank, HashMap, recursion, switch expressions |
