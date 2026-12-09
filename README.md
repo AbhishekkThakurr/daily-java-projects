@@ -34,3 +34,4 @@ Each day gets its own folder with the source code and a short README explaining 
 | 24 | [Dijkstra Shortest Path Finder](day-024-dijkstra-shortest-path/) | Weighted graph, Dijkstra's algorithm, PriorityQueue, Comparator, HashMap distances, path reconstruction |
 | 25 | [LRU Cache](day-025-lru-cache/) | Generics, LinkedHashMap access-order, removeEldestEntry eviction, anonymous inner class, switch expressions |
 | 26 | [Union-Find Network](day-026-union-find-network/) | Disjoint Set Union, path compression, union by rank, HashMap, recursion, switch expressions |
+| 27 | [Huffman Coding](day-027-huffman-coding/) | Greedy algorithm, PriorityQueue min-heap, binary tree, HashMap frequencies, prefix codes, encode/decode |
