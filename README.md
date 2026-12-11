@@ -36,3 +36,4 @@ Each day gets its own folder with the source code and a short README explaining 
 | 26 | [Union-Find Network](day-026-union-find-network/) | Disjoint Set Union, path compression, union by rank, HashMap, recursion, switch expressions |
 | 27 | [Huffman Coding](day-027-huffman-coding/) | Greedy algorithm, PriorityQueue min-heap, binary tree, HashMap frequencies, prefix codes, encode/decode |
 | 28 | [Bloom Filter Username Checker](day-028-bloom-filter/) | Bloom filter, BitSet, double hashing, FNV-1a hashing, probabilistic set membership |
+| 29 | [Sudoku Solver](day-029-sudoku-solver/) | Backtracking, recursion, 2D arrays, row/column/box validation |
