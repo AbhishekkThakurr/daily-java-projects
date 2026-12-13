@@ -38,3 +38,4 @@ Each day gets its own folder with the source code and a short README explaining 
 | 28 | [Bloom Filter Username Checker](day-028-bloom-filter/) | Bloom filter, BitSet, double hashing, FNV-1a hashing, probabilistic set membership |
 | 29 | [Sudoku Solver](day-029-sudoku-solver/) | Backtracking, recursion, 2D arrays, row/column/box validation |
 | 30 | [0/1 Knapsack Solver](day-030-knapsack-solver/) | Dynamic programming, DP table, solution reconstruction, nested classes, input validation |
+| 31 | [KMP Pattern Matcher](day-031-kmp-pattern-matcher/) | KMP string matching, prefix function (LPS table), overlapping matches, ArrayList, input validation |
