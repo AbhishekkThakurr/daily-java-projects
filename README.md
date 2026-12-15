@@ -40,3 +40,4 @@ Each day gets its own folder with the source code and a short README explaining 
 | 30 | [0/1 Knapsack Solver](day-030-knapsack-solver/) | Dynamic programming, DP table, solution reconstruction, nested classes, input validation |
 | 31 | [KMP Pattern Matcher](day-031-kmp-pattern-matcher/) | KMP string matching, prefix function (LPS table), overlapping matches, ArrayList, input validation |
 | 32 | [Segment Tree Range Query](day-032-segment-tree/) | Segment tree, recursion, divide and conquer, range sum query, point update, input validation |
+| 33 | [Topological Sort Task Scheduler](day-033-topological-sort-scheduler/) | Topological sort (Kahn's algorithm), directed graph adjacency list, indegree, Queue, cycle detection |
