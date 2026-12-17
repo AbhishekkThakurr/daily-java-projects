@@ -42,3 +42,4 @@ Each day gets its own folder with the source code and a short README explaining 
 | 32 | [Segment Tree Range Query](day-032-segment-tree/) | Segment tree, recursion, divide and conquer, range sum query, point update, input validation |
 | 33 | [Topological Sort Task Scheduler](day-033-topological-sort-scheduler/) | Topological sort (Kahn's algorithm), directed graph adjacency list, indegree, Queue, cycle detection |
 | 34 | [A* Maze Path Finder](day-034-astar-maze-pathfinder/) | A* search, Manhattan heuristic, PriorityQueue open set, HashMap parent tracking, path reconstruction |
+| 35 | [Kruskal Minimum Spanning Tree](day-035-kruskal-minimum-spanning-tree/) | Kruskal's algorithm, greedy edge selection, Union-Find with path compression and union by rank, Comparator sorting, cycle detection |
