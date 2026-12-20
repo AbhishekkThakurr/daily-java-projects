@@ -45,3 +45,4 @@ Each day gets its own folder with the source code and a short README explaining 
 | 35 | [Kruskal Minimum Spanning Tree](day-035-kruskal-minimum-spanning-tree/) | Kruskal's algorithm, greedy edge selection, Union-Find with path compression and union by rank, Comparator sorting, cycle detection |
 | 36 | [Token Bucket Rate Limiter](day-036-token-bucket-rate-limiter/) | Token bucket algorithm, API rate limiting, time-based refill, encapsulation, input validation |
 | 37 | [Consistent Hashing Load Balancer](day-037-consistent-hashing-load-balancer/) | Consistent hashing, virtual nodes, TreeMap hash ring, MD5 hashing, key distribution |
+| 38 | [JSON Parser](day-038-json-parser/) | Recursive descent parsing, recursion, LinkedHashMap, ArrayList, custom exception, pattern matching |
