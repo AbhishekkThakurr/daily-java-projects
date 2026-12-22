@@ -47,3 +47,4 @@ Each day gets its own folder with the source code and a short README explaining 
 | 37 | [Consistent Hashing Load Balancer](day-037-consistent-hashing-load-balancer/) | Consistent hashing, virtual nodes, TreeMap hash ring, MD5 hashing, key distribution |
 | 38 | [JSON Parser](day-038-json-parser/) | Recursive descent parsing, recursion, LinkedHashMap, ArrayList, custom exception, pattern matching |
 | 39 | [Mini HTTP Server](day-039-mini-http-server/) | ServerSocket/Socket networking, HTTP request parsing, routing, status codes, thread pool, AtomicInteger |
+| 40 | [Arithmetic Expression Evaluator](day-040-expression-evaluator/) | Shunting-yard algorithm, tokenising, ArrayDeque stacks, operator precedence/associativity, enum/record, custom exception |
