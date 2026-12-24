@@ -49,3 +49,4 @@ Each day gets its own folder with the source code and a short README explaining 
 | 39 | [Mini HTTP Server](day-039-mini-http-server/) | ServerSocket/Socket networking, HTTP request parsing, routing, status codes, thread pool, AtomicInteger |
 | 40 | [Arithmetic Expression Evaluator](day-040-expression-evaluator/) | Shunting-yard algorithm, tokenising, ArrayDeque stacks, operator precedence/associativity, enum/record, custom exception |
 | 41 | [Blockchain Ledger](day-041-blockchain-ledger/) | SHA-256 hashing (MessageDigest), proof-of-work nonce mining, previous-hash linking, chain validation, tamper detection |
+| 42 | [In-Memory Pub/Sub Message Broker](day-042-pub-sub-broker/) | Publish/subscribe pattern, topics, @FunctionalInterface lambdas, record, HashMap history, replay for late subscribers |
