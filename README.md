@@ -52,3 +52,4 @@ Each day gets its own folder with the source code and a short README explaining 
 | 42 | [In-Memory Pub/Sub Message Broker](day-042-pub-sub-broker/) | Publish/subscribe pattern, topics, @FunctionalInterface lambdas, record, HashMap history, replay for late subscribers |
 | 43 | [Merkle Tree](day-043-merkle-tree/) | Merkle (hash) tree, SHA-256 leaf/parent hashing, odd-node duplication, inclusion proofs, tamper detection |
 | 44 | [AVL Tree](day-044-avl-tree/) | Self-balancing BST, balance factor, LL/RR/LR/RL rotations, stored heights, traversals |
+| 45 | [Skip List](day-045-skip-list/) | Layered linked lists, probabilistic promotion, predecessor tracking, range query, seeded Random |
