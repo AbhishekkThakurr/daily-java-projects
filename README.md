@@ -56,3 +56,4 @@ Each day gets its own folder with the source code and a short README explaining 
 | 46 | [Fenwick Tree](day-046-fenwick-tree/) | Binary Indexed Tree, lowest set bit (i & -i), prefix/range sums, point update, binary lifting search |
 | 47 | [Sparse Table](day-047-sparse-table-rmq/) | Sparse table, O(1) range min/max query, overlapping blocks, precomputed logs, idempotent operations |
 | 48 | [Suffix Array with Kasai LCP](day-048-suffix-array/) | Suffix array rank doubling, Kasai LCP, binary search bounds, longest repeated substring, distinct substrings |
+| 49 | [Aho-Corasick Multi-Pattern Search](day-049-aho-corasick/) | Aho-Corasick automaton, trie failure links, BFS link construction, output inheritance, overlapping matches |
