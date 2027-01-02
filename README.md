@@ -58,3 +58,4 @@ Each day gets its own folder with the source code and a short README explaining 
 | 48 | [Suffix Array with Kasai LCP](day-048-suffix-array/) | Suffix array rank doubling, Kasai LCP, binary search bounds, longest repeated substring, distinct substrings |
 | 49 | [Aho-Corasick Multi-Pattern Search](day-049-aho-corasick/) | Aho-Corasick automaton, trie failure links, BFS link construction, output inheritance, overlapping matches |
 | 50 | [Floyd-Warshall All-Pairs Shortest Path](day-050-floyd-warshall/) | Floyd-Warshall DP, all-pairs shortest paths, negative edges, negative-cycle detection, path reconstruction |
+| 51 | [Edit Distance (Levenshtein) with Alignment](day-051-edit-distance/) | Levenshtein edit distance, DP over string prefixes, alignment backtracking, similarity score, spell-check suggestion |
